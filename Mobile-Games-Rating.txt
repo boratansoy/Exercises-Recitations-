@@ -1,0 +1,17 @@
+Game Name,Developer,Genre,Rating
+Candy Crush Saga,King,Puzzle,4.6
+Clash of Clans,Supercell,Strategy,4.5
+Among Us,InnerSloth,Party,4.4
+Pokémon GO,Niantic,Augmented Reality,4.3
+PUBG Mobile,Tencent Games,Battle Royale,4.2
+Roblox,Roblox Corporation,Sandbox,4.5
+Fortnite,Epic Games,Battle Royale,4.1
+Genshin Impact,miHoYo,Action RPG,4.7
+Call of Duty: Mobile,Activision,Shooter,4.3
+Subway Surfers,SYBO Games,Endless Runner,4.5
+Temple Run,Imangi Studios,Endless Runner,4.2
+Angry Birds,Rovio Entertainment,Arcade,4.3
+Fruit Ninja,Halfbrick Studios,Arcade,4.4
+Brawl Stars,Supercell,Action,4.5
+Minecraft,Mojang,Sandbox,4.8
+Asphalt 9: Legends,Gameloft,Racing,4.6
