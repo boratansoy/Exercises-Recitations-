@@ -1,0 +1,31 @@
+class BankAccount:
+    def __init__(self,id,name):
+        self.balance= 0
+        self.id=id
+        self.name=name
+
+        def deposit(self,depositAmount):
+            if int(depositAmount) > 0:
+                self.balance+=depositAmount
+            else:
+                print("Enter a positive amount.")
+        
+        def withdraw(self,withdrawAmount):
+            if int(withdrawAmount)>0 and int(withdrawAmount)<self.balance:
+                self.balance-=withdrawAmount
+            else:
+                print("Invalid amount.")
+
+        def display_balance(self):
+            return self.balance
+        
+
+account1 = BankAccount(1, "Alice")
+account2 = BankAccount(2, "Bob")
+account1.deposit(100)
+account1.withdraw(50)
+account1.display_balance()
+account2.display_balance()
+
+        
+        
